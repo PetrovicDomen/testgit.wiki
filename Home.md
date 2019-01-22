@@ -1,6 +1,6 @@
 ##  Dobrodošli v projektu "Izbira in nakup letalskih kart"
 ## Projekt
-Projekt zajema težave, dosežke in razporeditev dela.
+Projekt zajema težave, dosežke in razporeditev dela pri izdelavi naloge "Načrtovanje spletne strani".
 Napisal sem štiri težave.
 * Napaka pri plačilu,
 * gumb(izbira destinacije ne deluje),
