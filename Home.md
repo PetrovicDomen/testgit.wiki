@@ -9,3 +9,4 @@ Napisal sem štiri težave.
 ### <br>Poleg tega sem še uporabljal:
 * labels
 * milestones
+* pull request
