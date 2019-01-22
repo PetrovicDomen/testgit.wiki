@@ -10,3 +10,5 @@ Napisal sem štiri težave.
 * labels
 * milestones
 * pull request
+<br>
+[težave](https://github.com/PetrovicDomen/testgit/issues)
