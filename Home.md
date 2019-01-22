@@ -6,3 +6,6 @@ Napisal sem štiri težave.
 * gumb(izbira destinacije ne deluje),
 * napaka pri plačilu,
 * izgled strani.
+Poleg tega sem še uporabljal:
+* labels
+* milestones
